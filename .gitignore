@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+ 
+# Virtual environments
+.venv/
+venv/
+env/
+ 
+# Anthropic / API keys
+.env
+*.env
+ 
+# OS
+.DS_Store
+Thumbs.db
+ 
+# IDE
+.vscode/
+.idea/
+ 
+# Streamlit
+.streamlit/secrets.toml
